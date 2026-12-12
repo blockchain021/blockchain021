@@ -1,6 +1,6 @@
 # Wallace Madger
 
-Estudante de Ciência da Computação em Maceió, AL, construindo carreira em **cibersegurança**.
+Estudante de Ciência da Computação, construindo carreira em **cibersegurança**.
 Busco estágio ou vaga júnior em TI, suporte ou segurança.
 
 *Computer Science student building a career in cybersecurity. Open to internship and junior IT, support and security roles.*
